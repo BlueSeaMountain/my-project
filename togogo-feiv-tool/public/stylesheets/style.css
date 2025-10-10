@@ -1,0 +1,733 @@
+body {
+  font: 16px microsoft yahei, simsun, sans-serif;
+}
+
+* {
+  font-size: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+li {
+  list-style: none
+}
+
+#header {
+  height: 80px;
+  line-height: 80px;
+  color: #fff;
+  margin-bottom: 25px;
+  overflow: hidden;
+  background: skyblue;
+  box-shadow: 0px 0px 10px 0px #000;
+}
+
+.header-name {
+  width: 1400px;
+  margin: 0 auto;
+  height: 80px;
+  position: relative;
+}
+
+#header h1 {
+  float: left;
+  padding-right: 20px;
+  margin-top: 23px;
+  line-height: 34px;
+  border-right: 4px solid #fff;
+  display: inline-block;
+}
+
+.create-btn {
+  margin-left: 40px;
+  color: #fff;
+  padding: 10px 20px;
+  background-color: #83b157;
+  height: 30px;
+  line-height: 30px;
+  float: right;
+  font-size: 20px;
+
+}
+
+.act {
+  -webkit-transition-property: transform;
+  transition-property: transform;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.act:hover {
+  transform: scale(1.2);
+  -webkit-transform: scale(1.2);
+  -moz-transform: scale(1.2);
+  -o-transform: scale(1.2);
+  -ms-transform: scale(1.2);
+}
+
+.search-tab {
+  float: right;
+  height: 50px;
+  margin-top: 15px
+}
+
+.search-btn {
+  margin-left: 10px;
+  background-color: #fff;
+  padding: 8px 14px;
+  height: 20px;
+  color: #333;
+  line-height: 20px;
+  margin-top: 7px;
+  float: right;
+  cursor: pointer;
+}
+
+.search {
+  margin-left: 10px;
+  background-color: #fff;
+  padding: 8px 14px;
+  height: 20px;
+  color: #333;
+  line-height: 20px;
+  margin-top: 4px;
+  float: right;
+  width: 400px;
+  border: 3px solid #cbcbcb;
+}
+
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.searchlist li {
+  height: 80px;
+  width: 396px;
+  box-sizing: border-box;
+  padding: 10px;
+  display: inline-block;
+}
+
+.item {
+  height: 150px;
+  width: 380px;
+  background-color: #75caf4;
+  display: block;
+  cursor: pointer;
+  overflow: hidden;
+  color: #fff;
+  padding: 10px;
+  line-height: 40px;
+  box-sizing: border-box;
+}
+
+.item>p {
+  width: 360px;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+}
+
+.view {
+  color: #fff;
+  width: 120px;
+  display: inline-block;
+  float: left;
+  text-align: center;
+}
+
+.name {
+  height: 80px;
+  margin: 10px 0;
+}
+
+.apiInfo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #666;
+  line-height: 60px;
+  height: 60px;
+}
+
+.namespan {
+  height: 80px;
+  width: 200px;
+  line-height: 80px;
+  background-color: skyblue;
+  display: inline-block;
+  color: #fff;
+  text-align: center;
+  font-size: 25px
+}
+
+.ti1 {
+  float: right;
+  width: 1000px;
+  background-color: #454545;
+  height: 80px
+}
+
+.nameinput {
+  height: 80px;
+  border: 0px solid transparent;
+  background-color: transparent;
+  font-size: 20px;
+  padding: 25px 20px;
+  width: 100%;
+  box-sizing: border-box;
+  display: inline-block;
+  color: #fff;
+  outline: none
+}
+
+.edit {
+  width: 1200px;
+  height: 700px;
+  border: 3px solid #cbcbcb;
+  box-sizing: border-box;
+  margin-top: 40px;
+  display: flex;
+}
+
+.edit_left,
+.edit_right {
+  width: 590px;
+  padding: 10px 20px;
+  display: inline-block;
+  box-sizing: border-box;
+
+}
+
+.edit_left,
+.edit_right em {
+  font-size: 25px;
+  text-align: center;
+  display: block;
+  line-height: 50px
+}
+
+.notice {
+  font-size: 12px;
+  line-height: 50px;
+  font-style: normal;
+  color: #DF5B6D;
+}
+
+.string-edit {
+  display: block;
+  width: 490px;
+  height: 600px;
+  margin: 0;
+  padding: 5px;
+  outline: 1px solid #ccc;
+  border: 1px solid #ccc;
+}
+
+/* 高清晰度textarea背景效果 */
+.textarea-glassmorphism {
+  position: relative;
+  background-color: rgba(255, 255, 255, 0.4) !important;
+  /* 降低背景透明度，让图片更清晰 */
+  backdrop-filter: blur(2px) !important;
+  /* 大幅减少模糊程度 */
+  -webkit-backdrop-filter: blur(2px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  color: #333;
+  font-family: 'microsoft yahei', simsun, sans-serif;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+.textarea-glassmorphism:focus {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+  /* 聚焦时略微提高透明度 */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  outline: none;
+}
+
+.textarea-container {
+  position: relative;
+  width: 490px;
+  height: 600px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.textarea-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url(../images/textarea_bg.png);
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+  /* 完全不透明，确保图片清晰可见 */
+  filter: brightness(1.05) contrast(1.05) saturate(1.1);
+  /* 轻微增强图片 */
+  z-index: -1;
+  background-size: 100% 100%;
+}
+
+/* 添加精美边框效果 */
+.textarea-container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* 添加文本区域的阴影效果，增强可读性 */
+.textarea-glassmorphism {
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.7);
+  padding: 10px !important;
+  box-sizing: border-box !important;
+}
+
+.json-show {
+  width: 100%;
+  height: 610px;
+  margin: 0;
+  /*padding: 5px;*/
+  box-sizing: border-box;
+  float: right;
+}
+
+.info p {
+  font-size: 25px;
+  padding: 5px
+}
+
+.info-edit {
+  display: block;
+  width: 1190px;
+  height: 100px;
+  margin: 0;
+  padding: 5px;
+}
+
+.ok-btn {
+  font-size: 18px;
+  padding: 22px 75px;
+  background: #83b157;
+  margin: 50px auto;
+  color: #fff;
+  text-align: center;
+  box-sizing: border-box;
+  display: inline-block;
+  cursor: pointer;
+}
+
+#view-btn {
+  height: 30px;
+  width: 100px;
+  position: absolute;
+  margin-left: -76px;
+  background-color: #83b157;
+  border: none;
+  border-radius: 4;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 20px;
+  outline: none
+}
+
+#view-btn:active {
+  background-color: #5B8C2C;
+}
+
+pre {
+  outline: 2px solid #ccc;
+  padding: 5px;
+  margin: 5px;
+}
+
+.string {
+  color: green;
+}
+
+.number {
+  color: darkorange;
+}
+
+.boolean {
+  color: blue;
+}
+
+.null {
+  color: magenta;
+}
+
+.key {
+  color: red;
+}
+
+.bottom {
+  margin-top: 100px;
+  padding: 0 50px;
+  box-sizing: border-box;
+}
+
+.morelink {
+  color: #fff;
+  background-size: 30px;
+  background-repeat: no-repeat;
+  background-position: 0;
+  height: 30px;
+  display: inline-block;
+  padding-left: 40px;
+  line-height: 30px;
+  margin-right: 100px;
+  background-color:skyblue;
+}
+
+.guide {
+  background-image: url(../images/guide.png);
+}
+
+.github {
+  background-image: url(../images/腾科logo.jpg);
+}
+
+#api-introduce {
+  width: 1180px;
+  height: 200px;
+  padding: 10px
+}
+
+#warn {
+  color: #f10027;
+  font-size: 16px;
+  height: 20px;
+  line-height: 20px;
+  display: none;
+  position: absolute;
+}
+
+.K {}
+
+body {
+  font: 16px 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* 更换字体 */
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); /* 添加渐变背景 */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* 确保页面高度至少为视口高度 */
+}
+
+#header {
+  height: 100px; /* 增加头部高度 */
+  line-height: 100px;
+  color: #fff;
+  margin-bottom: 30px; /* 增加底部间距 */
+  overflow: hidden;
+  background: linear-gradient(45deg, #6a11cb 0%, #2575fc 100%); /* 更换头部背景渐变 */
+  box-shadow: 0px 5px 15px 0px rgba(0, 0, 0, 0.3); /* 增加阴影效果 */
+}
+
+.header-name {
+  width: 90%; /* 调整宽度 */
+  max-width: 1200px; /* 最大宽度 */
+  margin: 0 auto;
+  height: 100px;
+  position: relative;
+  display: flex;
+  align-items: center; /* 垂直居中 */
+}
+
+#header h1 {
+  float: left;
+  padding-right: 25px; /* 增加右侧间距 */
+  margin-top: 0;
+  line-height: 100px; /* 垂直居中 */
+  border-right: 4px solid #fff;
+  display: inline-block;
+  font-size: 28px; /* 增大字体大小 */
+}
+
+.create-btn {
+  margin-left: auto; /* 右对齐 */
+  color: #fff;
+  padding: 12px 25px; /* 增加内边距 */
+  background-color: #ff6b6b; /* 更换按钮颜色 */
+  height: auto;
+  line-height: normal;
+  font-size: 22px; /* 增大字体大小 */
+  border-radius: 5px; /* 圆角效果 */
+  transition: all 0.3s ease; /* 过渡效果 */
+}
+
+.create-btn:hover {
+  background-color: #ff4757; /* 悬停颜色变化 */
+  transform: scale(1.05); /* 放大效果 */
+}
+
+.container {
+  width: 90%; /* 调整宽度 */
+  max-width: 1200px; /* 最大宽度 */
+  margin: 0 auto;
+  flex: 1; /* 填充剩余空间 */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* 垂直居中 */
+}
+
+.apiInfo {
+  font-size: 28px; /* 增大字体大小 */
+  font-weight: bold;
+  color: #333; /* 更换颜色 */
+  line-height: 60px;
+  height: 60px;
+  margin-bottom: 20px; /* 增加底部间距 */
+}
+
+.namespan {
+  height: 80px;
+  width: 220px; /* 增加宽度 */
+  line-height: 80px;
+  background-color: #00b894; /* 更换背景颜色 */
+  display: inline-block;
+  color: #fff;
+  text-align: center;
+  font-size: 28px; /* 增大字体大小 */
+  border-radius: 5px 0 0 5px; /* 圆角效果 */
+}
+
+.ti1 {
+  float: right;
+  width: calc(100% - 220px); /* 自适应宽度 */
+  background-color: #f1f2f6; /* 更换背景颜色 */
+  height: 80px;
+  border-radius: 0 5px 5px 0; /* 圆角效果 */
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1); /* 内阴影效果 */
+}
+
+.nameinput {
+  height: 80px;
+  border: 0px solid transparent;
+  background-color: transparent;
+  font-size: 22px; /* 增大字体大小 */
+  padding: 25px 20px;
+  width: 100%;
+  box-sizing: border-box;
+  display: inline-block;
+  color: #333; /* 更换颜色 */
+  outline: none;
+}
+
+.edit {
+  width: 100%; /* 调整宽度 */
+  height: auto; /* 自适应高度 */
+  border: 3px solid #dfe4ea; /* 更换边框颜色 */
+  box-sizing: border-box;
+  margin-top: 40px;
+  display: flex;
+  border-radius: 5px; /* 圆角效果 */
+  box-shadow: 0px 5px 15px 0px rgba(0, 0, 0, 0.1); /* 阴影效果 */
+}
+
+.edit_left,
+.edit_right {
+  width: 50%; /* 平均分配宽度 */
+  padding: 30px; /* 增加内边距 */
+  display: inline-block;
+  box-sizing: border-box;
+}
+
+.edit_left,
+.edit_right em {
+  font-size: 28px; /* 增大字体大小 */
+  text-align: center;
+  display: block;
+  line-height: 50px;
+  margin-bottom: 20px; /* 增加底部间距 */
+}
+
+.notice {
+  font-size: 14px; /* 增大字体大小 */
+  line-height: 30px;
+  font-style: normal;
+  color: #DF5B6D;
+  margin-bottom: 10px; /* 增加底部间距 */
+}
+
+.string-edit {
+  display: block;
+  width: 100%; /* 调整宽度 */
+  height: 400px; /* 调整高度 */
+  margin: 0;
+  padding: 15px; /* 增加内边距 */
+  outline: 1px solid #ccc;
+  border: 1px solid #ccc;
+  border-radius: 5px; /* 圆角效果 */
+  font-size: 18px; /* 增大字体大小 */
+  resize: none; /* 禁止调整大小 */
+}
+
+.json-show {
+  width: 100%; /* 调整宽度 */
+  height: auto; /* 自适应高度 */
+  margin: 0;
+  box-sizing: border-box;
+  float: right;
+  padding: 15px; /* 增加内边距 */
+  border-radius: 5px; /* 圆角效果 */
+  background-color: #fff; /* 更换背景颜色 */
+  box-shadow: 0px 5px 15px 0px rgba(0, 0, 0, 0.1); /* 阴影效果 */
+}
+.ok-btn {
+  font-size: 20px; /* 增大字体大小 */
+  padding: 20px 80px; /* 增加内边距 */
+  background: #0097e6; /* 更换背景颜色 */
+  margin: 50px auto;
+  color: #fff;
+  text-align: center;
+  box-sizing: border-box;
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 5px; /* 圆角效果 */
+  transition: all 0.3s ease; /* 过渡效果 */
+}
+
+.ok-btn:hover {
+  background: #00a8ff; /* 悬停颜色变化 */
+  transform: scale(1.05); /* 放大效果 */
+}
+
+#view-btn {
+  height: 35px; /* 增加高度 */
+  width: 120px; /* 增加宽度 */
+  position: absolute;
+  margin-left: -76px;
+  background-color: #00b894; /* 更换背景颜色 */
+  border: none;
+  border-radius: 5px; /* 圆角效果 */
+  color: #fff;
+  cursor: pointer;
+  margin-top: 20px;
+  outline: none;
+  transition: all 0.3s ease; /* 过渡效果 */
+}
+
+#view-btn:active {
+  background-color: #00947e; /* 点击颜色变化 */
+}
+
+.bottom {
+  margin-top: 100px;
+  padding: 0 50px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+}
+
+.morelink {
+  color: #333; /* 更换颜色 */
+  background-size: 30px;
+  background-repeat: no-repeat;
+  background-position: 0;
+  height: 30px;
+  display: inline-block;
+  padding-left: 40px;
+  line-height: 30px;
+  margin: 0 20px; /* 调整间距 */
+  font-size: 18px; /* 增大字体大小 */
+  transition: all 0.3s ease; /* 过渡效果 */
+}
+
+.morelink:hover {
+  color: #0097e6; /* 悬停颜色变化 */
+  transform: scale(1.05); /* 放大效果 */
+}
+.show-all-btn {
+  padding-right: 0;
+  color: red;
+  margin-left: auto; /* 右对齐 */
+  color: #fff;
+  padding: 12px 25px; /* 增加内边距 */
+  background-color: #ff6b6b; /* 更换按钮颜色 */
+  height: auto;
+  line-height: normal;
+  font-size: 22px; /* 增大字体大小 */
+  border-radius: 4px; /* 圆角效果 */
+  transition: all 0.3s ease; /* 过渡效果 */
+}
+/* 添加或修改以下CSS规则 */
+.search-tab {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* 按钮之间的间距 */
+  margin-left: auto; /* 使整个按钮组靠右 */
+  line-height: 50px;
+}
+
+.create-btn, .show-all-btn, .search-btn {
+  white-space: nowrap; /* 防止按钮文字换行 */
+  padding: 12px 16px; /* 统一内边距 */
+  margin-left: 0; /* 移除原有左边距 */
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search {
+  width: 300px; /* 调整搜索框宽度 */
+  margin-top: 0; /* 移除原有顶部边距 */
+}
+
+.time-info {
+    margin: 15px 0;
+    padding: 10px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+}
+
+.time-item {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.time-label {
+    font-weight: bold;
+    color: #555;
+    margin-right: 10px;
+}
+
+.time-value {
+    color: #333;
+}
+
+.user-info {
+    font-size: 14px;
+    color:#fff;
+    margin-left: 15px;
+}
+.logout-link {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.logout-link:hover {
+    color: skyblue;
+    text-decoration: none;
+}

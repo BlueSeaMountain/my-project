@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>腾科前端接口可视化工具</title>
+    <link rel="shortcut icon" type="image/jpg" href="/images/腾科logo.jpg" />
+    <link href="/stylesheets/parse.css" rel='stylesheet'>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+    <script type="text/javascript" src="/lib/jquery.js"></script>
+    <script>
+        // 搜索
+        function submitSearch() {
+            // 取出输入框的关键字
+            var keyword = document.getElementById('search').value.replace(/\s/g, '');
+            if (keyword) {
+                location.href = '/search/' + keyword;
+            } else {
+                alert('请输入要查找内容');
+            }
+        }
+
+        // 键盘回车触发搜索
+        function keyForm(event) {
+            if (event.keyCode === 13) {
+                submitSearch();
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="header-name">
+            <a href="/" style="color: #fff;">
+                <h1>接口可视化工具</h1>
+            </a>
+            <div class="search-tab">
+                <%if(typeof user !== 'undefined' && user){%>
+                <a href="/create" class="create-btn act">创建新接口</a>
+                <a href="/showAll" class="show-all-btn act">显示全部接口</a>
+                <div class="search-container">
+                    <span class="search-btn" onclick="submitSearch()">本地接口搜索</span>
+                    <input class="search" id="search" placeholder="输入接口中名或英文url" onkeyup="keyForm(event)" />
+                    <span class="user-info">
+                        欢迎，<%=user.username%> | <a href="logout" class="logout-link">退出</a>
+                    </span>
+                </div>
+                <%}%>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <%- body %>
+            </div>
+            <div class="bottom header-name">
+                <a href="https://www.togogo.net/" class="guide morelink act" target="_blank">学习更多</a>
+                <a href="https://www.togogo.net/" class="github morelink act" target="_blank">
+                    Copyright © 2018 - 2024 广州腾科网络技术有限公司 All rights reserved 粤ICP备12042194号 - 5
+                </a>
+            </div>
+</body>
+
+</html>

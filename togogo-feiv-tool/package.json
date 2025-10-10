@@ -1,0 +1,13 @@
+{
+  "name": "togogo-feiv-tool",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.2.0",
+    "cookie-parser": "^1.4.7",
+    "ejs": ">= 0.0.1",
+    "express": "2.5.8",
+    "express-session": "^1.18.2"
+  }
+}
